@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Новогодняя открытка</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="snow-container" id="snow"></div>
+
+    <nav class="top-nav">
+        <button id="menu-toggle" class="hamburger-btn" aria-label="Меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div id="dropdown-1" class="dropdown-menu">
+            <button class="menu-item" data-target="page-home">Главная</button>
+            <button class="menu-item" data-target="page-gallery">Галерея</button>
+            <button id="pages-submenu-btn" class="menu-item has-sub">
+                Страницы <span>▸</span>
+            </button>
+
+            <div id="dropdown-2" class="submenu">
+                <button class="submenu-item" data-target="page-1">Страница 1</button>
+                <button class="submenu-item" data-target="page-2">Страница 2</button>
+                <button class="submenu-item" data-target="page-3">Страница 3</button>
+                <button class="submenu-item" data-target="page-4">Страница 4</button>
+                <button class="submenu-item" data-target="page-5">Страница 5</button>
+                <button class="submenu-item" data-target="page-6">Страница 6</button>
+                <button class="submenu-item" data-target="page-7">Страница 7</button>
+                <button class="submenu-item" data-target="page-8">Страница 8</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="card-wrapper">
+
+        <!-- ГЛАВНАЯ СТРАНИЦА -->
+        <section id="page-home" class="postcard-page active cover-page">
+            <div class="gold-frame">
+                <div class="cover-decor"></div>
+                <h1 class="cover-title">С НОВЫМ ГОДОМ!</h1>
+                <p class="cover-subtitle">Марьяночка, поздравляю тебя с новым 2027 годом!!!
+                     За этот год мы много нового попробовали вместе.
+                      Я безгранично благодарен тебе за это прекрасное времяпровождение.
+                       Этот год, скорее всего, будет для тебя не легким, поэтому хочу пожелать тебе:
+                        терпения, сил, новых мест, изученных вместе, и побольше запоминающихся моментов,
+                         конечно, положительных. Пусть 2027 год будет в 2 раза красочнее и продуктивнее.
+                          Я очень сильно люблю и ценю тебя.</p>
+                <div class="cover-buttons">
+                    <button class="btn-card" data-target="page-gallery">Галерея</button>
+                    <button class="btn-card btn-arrow" data-target="page-1">&#10230;</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- СТРАНИЦА 1 -->
+        <section id="page-1" class="postcard-page">
+            <div class="page-indicator">1 / 8</div>
+            <div class="scrapbook-grid">
+                <div class="heart-spot" style="grid-area: 1 / 1;">
+                    <button class="heart-trigger" data-modal="modal-1">
+                        <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        <span>Нажми на меня</span>
+                    </button>
+                </div>
+                <div class="polaroid tilt-right" style="grid-area: 1 / 2;">
+                    <img src="asset/7.jpg" alt="Фото 1">
+                </div>
+                <div class="polaroid tilt-left" style="grid-area: 2 / 1;">
+                    <img src="asset/2.jpg" alt="Фото 2">
+                </div>
+                <div class="polaroid tilt-slight-right" style="grid-area: 2 / 2;">
+                    <img src="asset/3.jpg" alt="Фото 3">
+                </div>
+            </div>
+            <button class="btn-next-page" data-target="page-2">&#10230;</button>
+        </section>
+
+        <!-- СТРАНИЦА 2 -->
+        <section id="page-2" class="postcard-page">
+            <div class="page-indicator">2 / 8</div>
+            <div class="scrapbook-grid">
+                <div class="polaroid tilt-left" style="grid-area: 1 / 1;">
+                    <img src="asset/47.jpg" alt="Фото 4">
+                </div>
+                <div class="note-card" style="grid-area: 1 / 2;">
+                    <p>Ты на столько сильно меня вдохновляешь, что я начал играть на гитаре!</p>
+                </div>
+                <div class="gif-frame" style="grid-area: 2 / 1;">
+                    <video src="asset/1.mp4" autoplay loop muted playsinline></video>
+                </div>
+                <div class="polaroid tilt-right" style="grid-area: 2 / 2;">
+                    <img src="asset/18.jpg" alt="Фото 5">
+                </div>
+                <div class="polaroid tilt-left full-span" style="grid-area: 3 / 1 / 4 / 3;">
+                    <img src="asset/48.jpg" alt="Фото 6">
+                </div>
+            </div>
+            <button class="btn-next-page" data-target="page-3">&#10230;</button>
+        </section>
+
+        <!-- СТРАНИЦА 3 -->
+        <section id="page-3" class="postcard-page">
+            <div class="page-indicator">3 / 8</div>
+            <div class="scrapbook-grid">
+                <div class="gif-frame" style="grid-area: 1 / 1;">
+                    <img src="asset/MC.gif" alt="Гифка 2">
+                </div>
+                <div class="polaroid tilt-right" style="grid-area: 1 / 2;">
+                    <img src="asset/MC1.jpg" alt="Фото 7">
+                </div>
+                <div class="polaroid tilt-left" style="grid-area: 2 / 1;">
+                    <img src="asset/MC2.jpg" alt="Фото 8">
+                </div>
+                <div class="note-card" style="grid-area: 2 / 2;">
+                    <p>Мне очень нравиться играть с тобой</p>
+                </div>
+            </div>
+            <button class="btn-next-page" data-target="page-4">&#10230;</button>
+        </section>
+
+        <!-- СТРАНИЦА 4 -->
+        <section id="page-4" class="postcard-page">
+            <div class="page-indicator">4 / 8</div>
+            <div class="scrapbook-grid">
+                <div class="note-card" style="grid-area: 1 / 1;">
+                    <p>И даже нравится ходить по театрам</p>
+                </div>
+                <div class="polaroid tilt-slight-right" style="grid-area: 1 / 2;">
+                    <img src="asset/9.jpg" alt="Фото 9">
+                </div>
+                <div class="polaroid tilt-left" style="grid-area: 2 / 1;">
+                    <img src="asset/10.jpg" alt="Фото 10">
+                </div>
+                <div class="gif-frame" style="grid-area: 2 / 2;">
+                    <video src="asset/КР1.mp4" autoplay loop muted playsinline></video>
+                </div>
+            </div>
+            <button class="btn-next-page" data-target="page-5">&#10230;</button>
+        </section>
+        <!-- СТРАНИЦА 5 -->
+        <section id="page-5" class="postcard-page">
+            <div class="page-indicator">5 / 8</div>
+            <div class="scrapbook-grid">
+                <div class="heart-spot" style="grid-area: 1 / 1;">
+                    <button class="heart-trigger" data-modal="modal-5">
+                        <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        <span>Нажми на меня</span>
+                    </button>
+                </div>
+                <div class="polaroid tilt-right" style="grid-area: 1 / 2;">
+                    <img src="asset/24.jpg" alt="Фото 11">
+                </div>
+                <div class="polaroid tilt-left full-span" style="grid-area: 2 / 1 / 3 / 3;">
+                    <img src="asset/49.jpg" alt="Фото 12">
+                </div>
+            </div>
+            <button class="btn-next-page" data-target="page-6">&#10230;</button>
+        </section>
+
+        <!-- СТРАНИЦА 6 -->
+        <section id="page-6" class="postcard-page">
+            <div class="page-indicator">6 / 8</div>
+            <div class="scrapbook-grid">
+                <div class="polaroid tilt-left" style="grid-area: 1 / 1;">
+                    <img src="asset/44.jpg" alt="Фото 13">
+                </div>
+                <div class="note-card" style="grid-area: 1 / 2;">
+                    <p>Спасибо большое за все, то что ты для меня делаешь</p>
+                </div>
+                <div class="gif-frame full-span" style="grid-area: 2 / 1 / 3 / 3;">
+                    <video src="asset/Gif1.mp4" autoplay loop muted playsinline></video>
+                </div>
+            </div>
+            <button class="btn-next-page" data-target="page-7">&#10230;</button>
+        </section>
+
+        <!-- СТРАНИЦА 7 -->
+        <section id="page-7" class="postcard-page">
+            <div class="page-indicator">7 / 8</div>
+            <div class="scrapbook-grid">
+                <div class="note-card" style="grid-area: 1 / 1;">
+                    <p>Спасибо за каждую ночь, проведенную вместе,
+                         хочу чтобы таких ночей было больше</p>
+                </div>
+                <div class="polaroid tilt-right" style="grid-area: 1 / 2;">
+                    <img src="asset/45.jpg" alt="Фото 14">
+                </div>
+                <div class="polaroid tilt-left" style="grid-area: 2 / 1;">
+                    <img src="asset/31.jpg" alt="Фото 15">
+                </div>
+                <div class="gif-frame" style="grid-area: 2 / 2;">
+                    <video src="asset/2.mp4" autoplay loop muted playsinline></video>
+                </div>
+            </div>
+            <button class="btn-next-page" data-target="page-8">&#10230;</button>
+        </section>
+
+        <!-- СТРАНИЦА 8 -->
+        <section id="page-8" class="postcard-page">
+            <div class="page-indicator">8 / 8</div>
+            <div class="scrapbook-grid">
+                <div class="polaroid tilt-left" style="grid-area: 1 / 1;">
+                    <img src="asset/27.jpg" alt="Фото 16">
+                </div>
+                <div class="heart-spot" style="grid-area: 1 / 2;">
+                    <button class="heart-trigger" data-modal="modal-8">
+                        <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        <span>Нажми на меня</span>
+                    </button>
+                </div>
+                <div class="polaroid tilt-slight-right" style="grid-area: 2 / 1;">
+                    <img src="asset/17.jpg" alt="Фото 17">
+                </div>
+                <div class="polaroid tilt-right" style="grid-area: 2 / 2;">
+                    <img src="asset/34.jpg" alt="Фото 18">
+                </div>
+            </div>
+            <button class="btn-next-page" data-target="page-home" title="В начало">&#10230;</button>
+        </section>
+
+        <!-- ГАЛЕРЕЯ -->
+        <section id="page-gallery" class="postcard-page gallery-page">
+            <div class="gallery-header">
+                <button class="btn-small-back" data-target="page-home">← На главную</button>
+                <h2>Наша Галерея</h2>
+            </div>
+            <div id="gallery-grid" class="gallery-grid"></div>
+        </section>
+
+    </main>
+
+    <!-- ВЫПАДАЮЩИЕ ПИСЬМА ДЛЯ СЕРДЕЧЕК -->
+    <div id="modal-1" class="letter-modal">
+        <div class="letter-paper">
+            <button class="close-letter">&times;</button>
+            <h3>Мне нравится как мы дурачимся</h3>
+            <p>Каждая секунда ,проведенного вместе времени, делает меня счастливее в тысячу раз.</p>
+        </div>
+    </div>
+
+    <div id="modal-5" class="letter-modal">
+        <div class="letter-paper">
+            <button class="close-letter">&times;</button>
+            <h3>И даже за тысячи километров</h3>
+            <p>Я испытываю к тебе невероятную привязанность</p>
+        </div>
+    </div>
+
+    <div id="modal-8" class="letter-modal">
+        <div class="letter-paper">
+            <button class="close-letter">&times;</button>
+            <h3>СПАСИБО ТЕБЕ ЗА ЭТОТ ПРЕКРАСНЫЙ ГОД</h3>
+            <p>Я ценю каждую секунду, проведенного времени с тобой.
+                Я обожаю твой голос, глаза, волосы, всю тебя.
+                Я люблю тебя.
+            </p>
+        </div>
+    </div>
+
+    <!-- ПРОСМОТР ФОТО В ГАЛЕРЕЕ -->
+    <div id="lightbox" class="lightbox">
+        <button id="close-lightbox" class="lightbox-close">&times;</button>
+        <img id="lightbox-img" src="" alt="Просмотр">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
